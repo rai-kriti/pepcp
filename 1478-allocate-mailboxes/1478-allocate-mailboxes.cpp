@@ -10,21 +10,31 @@ public:
         vector<vector<int>> cost(n, vector<int>(n, 0));
 
 
-        for (int i = 0; i < n; i++) {
+        
+vector<int> prefix(n + 1, 0);
 
-            for (int j = i; j < n; j++) {
+for (int i = 0; i < n; i++) {
+    prefix[i + 1] = prefix[i] + houses[i];
+}
 
-                int mid = (i + j) / 2;
+cost.resize(n, vector<int>(n, 0));
 
-                int sum = 0;
+for (int i = 0; i < n; i++) {
 
-                for (int x = i; x <= j; x++) {
-                    sum += abs(houses[x] - houses[mid]);
-                }
+    for (int j = i; j < n; j++) {
 
-                cost[i][j] = sum;
-            }
-        }
+        int mid = (i + j) / 2;
+
+        int left = houses[mid] * (mid - i + 1)
+                 - (prefix[mid + 1] - prefix[i]);
+
+        int right = (prefix[j + 1] - prefix[mid + 1])
+                  - houses[mid] * (j - mid);
+
+        cost[i][j] = left + right;
+    }
+}
+
 
 
         //recursion dp
