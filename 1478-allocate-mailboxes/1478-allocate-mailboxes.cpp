@@ -1,67 +1,89 @@
 
 class Solution {
 public:
+    int n;
+
+    vector<vector<int>> cost;
+    vector<vector<int>> dp;
+
+    // Time complexity: O(n log n) per DP row
+    void solve(int b, int left, int right, int optleft, int optright) {
+
+        if (left > right) return;
+
+        int mid = (left + right) / 2;
+
+        int bestcost = 1e9;
+        int bestpos = -1;
+
+        for (int p = optleft; p <= min(optright, mid - 1); p++) {
+
+            int curr = dp[b - 1][p] + cost[p][mid - 1];
+
+            if (curr < bestcost) {
+
+                bestcost = curr;
+                bestpos = p;
+            }
+        }
+
+        dp[b][mid] = bestcost;
+
+        solve(b, left, mid - 1, optleft, bestpos);
+
+        solve(b, mid + 1, right, bestpos, optright);
+    }
+
     int minDistance(vector<int>& houses, int k) {
 
         sort(houses.begin(), houses.end());
 
-        int n = houses.size();
+        n = houses.size();
 
-        vector<vector<int>> cost(n, vector<int>(n, 0));
+        // Prefix sum: O(n)
 
+        vector<int> prefix(n + 1, 0);
 
-        
-vector<int> prefix(n + 1, 0);
+        for (int i = 0; i < n; i++) {
 
-for (int i = 0; i < n; i++) {
-    prefix[i + 1] = prefix[i] + houses[i];
-}
+            prefix[i + 1] = prefix[i] + houses[i];
+        }
 
-cost.resize(n, vector<int>(n, 0));
+        // Interval costs: O(n^2)
 
-for (int i = 0; i < n; i++) {
+        cost.assign(n, vector<int>(n, 0));
 
-    for (int j = i; j < n; j++) {
+        for (int left = 0; left < n; left++) {
 
-        int mid = (i + j) / 2;
+            for (int right = left; right < n; right++) {
 
-        int left = houses[mid] * (mid - i + 1)
-                 - (prefix[mid + 1] - prefix[i]);
+                int mid = (left + right) / 2;
 
-        int right = (prefix[j + 1] - prefix[mid + 1])
-                  - houses[mid] * (j - mid);
+                int leftcost =
+                    houses[mid] * (mid - left + 1)
+                    - (prefix[mid + 1] - prefix[left]);
 
-        cost[i][j] = left + right;
-    }
-}
+                int rightcost =
+                    (prefix[right + 1] - prefix[mid + 1])
+                    - houses[mid] * (right - mid);
 
-
-
-        //recursion dp
-        vector<vector<int>> dp(n + 1, vector<int>(k + 1, 1e9));
-
-        
-        dp[n][0] = 0;
-
-        for (int i = n - 1; i >= 0; i--) {
-
-            for (int boxes = 1; boxes <= k; boxes++) {
-
-                int ans = 1e9;
-
-                for (int j = i; j < n; j++) {
-
-                    int curr = cost[i][j];
-
-                    int next = dp[j + 1][boxes - 1];
-
-                    ans = min(ans, curr + next);
-                }
-
-                dp[i][boxes] = ans;
+                cost[left][right] = leftcost + rightcost;
             }
         }
 
-        return dp[0][k];
+        // DP initialization: O(nk)
+
+        dp.assign(k + 1, vector<int>(n + 1, 1e9));
+
+        dp[0][0] = 0;
+
+        // Divide and Conquer DP: O(knlogn)
+
+        for (int b = 1; b <= k; b++) {
+
+            solve(b, b, n, b - 1, n - 1);
+        }
+
+        return dp[k][n];
     }
 };
