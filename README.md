@@ -494,6 +494,7 @@ Leetcode
 | [0992-subarrays-with-k-different-integers](https://github.com/rai-kriti/pepcp/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1051-height-checker](https://github.com/rai-kriti/pepcp/tree/main/1051-height-checker/) | Easy |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/rai-kriti/pepcp/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
+| [1603-design-parking-system](https://github.com/rai-kriti/pepcp/tree/main/1603-design-parking-system/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/rai-kriti/pepcp/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -532,6 +533,7 @@ Leetcode
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/rai-kriti/pepcp/tree/main/0043-multiply-strings/) | Medium |
 | [0067-add-binary](https://github.com/rai-kriti/pepcp/tree/main/0067-add-binary/) | Easy |
+| [1603-design-parking-system](https://github.com/rai-kriti/pepcp/tree/main/1603-design-parking-system/) | Easy |
 | [1706-where-will-the-ball-fall](https://github.com/rai-kriti/pepcp/tree/main/1706-where-will-the-ball-fall/) | Medium |
 | [2549-count-distinct-numbers-on-board](https://github.com/rai-kriti/pepcp/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 ## String
@@ -715,6 +717,7 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0355-design-twitter](https://github.com/rai-kriti/pepcp/tree/main/0355-design-twitter/) | Medium |
+| [1603-design-parking-system](https://github.com/rai-kriti/pepcp/tree/main/1603-design-parking-system/) | Easy |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
