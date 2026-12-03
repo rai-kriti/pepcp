@@ -98,6 +98,7 @@ Leetcode
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/rai-kriti/pepcp/tree/main/1589-maximum-sum-obtained-of-any-permutation/) | Medium |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/rai-kriti/pepcp/tree/main/1594-maximum-non-negative-product-in-a-matrix/) | Medium |
 | [1626-best-team-with-no-conflicts](https://github.com/rai-kriti/pepcp/tree/main/1626-best-team-with-no-conflicts/) | Medium |
+| [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
 | [1690-stone-game-vii](https://github.com/rai-kriti/pepcp/tree/main/1690-stone-game-vii/) | Medium |
 | [1706-where-will-the-ball-fall](https://github.com/rai-kriti/pepcp/tree/main/1706-where-will-the-ball-fall/) | Medium |
 | [1813-sentence-similarity-iii](https://github.com/rai-kriti/pepcp/tree/main/1813-sentence-similarity-iii/) | Medium |
@@ -138,6 +139,7 @@ Leetcode
 | [1255-maximum-score-words-formed-by-letters](https://github.com/rai-kriti/pepcp/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1331-rank-transform-of-an-array](https://github.com/rai-kriti/pepcp/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rai-kriti/pepcp/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
 | [1943-describe-the-painting](https://github.com/rai-kriti/pepcp/tree/main/1943-describe-the-painting/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/rai-kriti/pepcp/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2549-count-distinct-numbers-on-board](https://github.com/rai-kriti/pepcp/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
@@ -718,6 +720,7 @@ Leetcode
 | ------- | ------- |
 | [0355-design-twitter](https://github.com/rai-kriti/pepcp/tree/main/0355-design-twitter/) | Medium |
 | [1603-design-parking-system](https://github.com/rai-kriti/pepcp/tree/main/1603-design-parking-system/) | Easy |
+| [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -896,4 +899,8 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/rai-kriti/pepcp/tree/main/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid/) | Hard |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
 <!---LeetCode Topics End-->
