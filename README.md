@@ -145,6 +145,7 @@ Leetcode
 | [1943-describe-the-painting](https://github.com/rai-kriti/pepcp/tree/main/1943-describe-the-painting/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/rai-kriti/pepcp/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2043-simple-bank-system](https://github.com/rai-kriti/pepcp/tree/main/2043-simple-bank-system/) | Medium |
+| [2336-smallest-number-in-infinite-set](https://github.com/rai-kriti/pepcp/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 | [2549-count-distinct-numbers-on-board](https://github.com/rai-kriti/pepcp/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [3242-design-neighbor-sum-service](https://github.com/rai-kriti/pepcp/tree/main/3242-design-neighbor-sum-service/) | Easy |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/rai-kriti/pepcp/tree/main/3381-maximum-subarray-sum-with-length-divisible-by-k/) | Medium |
@@ -440,6 +441,7 @@ Leetcode
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rai-kriti/pepcp/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1834-single-threaded-cpu](https://github.com/rai-kriti/pepcp/tree/main/1834-single-threaded-cpu/) | Medium |
 | [1845-seat-reservation-manager](https://github.com/rai-kriti/pepcp/tree/main/1845-seat-reservation-manager/) | Medium |
+| [2336-smallest-number-in-infinite-set](https://github.com/rai-kriti/pepcp/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 | [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/rai-kriti/pepcp/tree/main/2662-minimum-cost-of-a-path-with-special-roads/) | Medium |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/rai-kriti/pepcp/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/rai-kriti/pepcp/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
@@ -697,6 +699,7 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0218-the-skyline-problem](https://github.com/rai-kriti/pepcp/tree/main/0218-the-skyline-problem/) | Hard |
+| [2336-smallest-number-in-infinite-set](https://github.com/rai-kriti/pepcp/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -731,6 +734,7 @@ Leetcode
 | [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
 | [1845-seat-reservation-manager](https://github.com/rai-kriti/pepcp/tree/main/1845-seat-reservation-manager/) | Medium |
 | [2043-simple-bank-system](https://github.com/rai-kriti/pepcp/tree/main/2043-simple-bank-system/) | Medium |
+| [2336-smallest-number-in-infinite-set](https://github.com/rai-kriti/pepcp/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 | [3242-design-neighbor-sum-service](https://github.com/rai-kriti/pepcp/tree/main/3242-design-neighbor-sum-service/) | Easy |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
