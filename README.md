@@ -437,6 +437,7 @@ Leetcode
 | [1388-pizza-with-3n-slices](https://github.com/rai-kriti/pepcp/tree/main/1388-pizza-with-3n-slices/) | Hard |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rai-kriti/pepcp/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1834-single-threaded-cpu](https://github.com/rai-kriti/pepcp/tree/main/1834-single-threaded-cpu/) | Medium |
+| [1845-seat-reservation-manager](https://github.com/rai-kriti/pepcp/tree/main/1845-seat-reservation-manager/) | Medium |
 | [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/rai-kriti/pepcp/tree/main/2662-minimum-cost-of-a-path-with-special-roads/) | Medium |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/rai-kriti/pepcp/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/rai-kriti/pepcp/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
@@ -725,6 +726,7 @@ Leetcode
 | [0355-design-twitter](https://github.com/rai-kriti/pepcp/tree/main/0355-design-twitter/) | Medium |
 | [1603-design-parking-system](https://github.com/rai-kriti/pepcp/tree/main/1603-design-parking-system/) | Easy |
 | [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
+| [1845-seat-reservation-manager](https://github.com/rai-kriti/pepcp/tree/main/1845-seat-reservation-manager/) | Medium |
 | [3242-design-neighbor-sum-service](https://github.com/rai-kriti/pepcp/tree/main/3242-design-neighbor-sum-service/) | Easy |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
