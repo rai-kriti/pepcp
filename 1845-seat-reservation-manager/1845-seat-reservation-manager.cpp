@@ -1,18 +1,25 @@
 class SeatManager {
 public:
-    priority_queue<int  , vector<int> , greater<int>> pq;
+    int nextseat;
+    priority_queue<int, vector<int>, greater<int>> pq;
 
     SeatManager(int n) {
-        for(int i=1 ; i<= n  ; i++) pq.push(i);
-
+        nextseat = 1;
     }
-    
+
     int reserve() {
-        int seat  = pq.top();
-        pq.pop();
+        if (!pq.empty()) {
+            int seat = pq.top();
+            pq.pop();
+            return seat;
+        }
+
+        int seat = nextseat;
+        nextseat++;
+
         return seat;
     }
-    
+
     void unreserve(int seatNumber) {
         pq.push(seatNumber);
     }
