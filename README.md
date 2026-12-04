@@ -108,6 +108,7 @@ Leetcode
 | [1947-maximum-compatibility-score-sum](https://github.com/rai-kriti/pepcp/tree/main/1947-maximum-compatibility-score-sum/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/rai-kriti/pepcp/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/rai-kriti/pepcp/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
+| [2043-simple-bank-system](https://github.com/rai-kriti/pepcp/tree/main/2043-simple-bank-system/) | Medium |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/rai-kriti/pepcp/tree/main/2218-maximum-value-of-k-coins-from-piles/) | Hard |
 | [2305-fair-distribution-of-cookies](https://github.com/rai-kriti/pepcp/tree/main/2305-fair-distribution-of-cookies/) | Medium |
 | [2549-count-distinct-numbers-on-board](https://github.com/rai-kriti/pepcp/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
@@ -143,6 +144,7 @@ Leetcode
 | [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
 | [1943-describe-the-painting](https://github.com/rai-kriti/pepcp/tree/main/1943-describe-the-painting/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/rai-kriti/pepcp/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2043-simple-bank-system](https://github.com/rai-kriti/pepcp/tree/main/2043-simple-bank-system/) | Medium |
 | [2549-count-distinct-numbers-on-board](https://github.com/rai-kriti/pepcp/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [3242-design-neighbor-sum-service](https://github.com/rai-kriti/pepcp/tree/main/3242-design-neighbor-sum-service/) | Easy |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/rai-kriti/pepcp/tree/main/3381-maximum-subarray-sum-with-length-divisible-by-k/) | Medium |
@@ -541,6 +543,7 @@ Leetcode
 | [0067-add-binary](https://github.com/rai-kriti/pepcp/tree/main/0067-add-binary/) | Easy |
 | [1603-design-parking-system](https://github.com/rai-kriti/pepcp/tree/main/1603-design-parking-system/) | Easy |
 | [1706-where-will-the-ball-fall](https://github.com/rai-kriti/pepcp/tree/main/1706-where-will-the-ball-fall/) | Medium |
+| [2043-simple-bank-system](https://github.com/rai-kriti/pepcp/tree/main/2043-simple-bank-system/) | Medium |
 | [2549-count-distinct-numbers-on-board](https://github.com/rai-kriti/pepcp/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [3242-design-neighbor-sum-service](https://github.com/rai-kriti/pepcp/tree/main/3242-design-neighbor-sum-service/) | Easy |
 ## String
@@ -727,6 +730,7 @@ Leetcode
 | [1603-design-parking-system](https://github.com/rai-kriti/pepcp/tree/main/1603-design-parking-system/) | Easy |
 | [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
 | [1845-seat-reservation-manager](https://github.com/rai-kriti/pepcp/tree/main/1845-seat-reservation-manager/) | Medium |
+| [2043-simple-bank-system](https://github.com/rai-kriti/pepcp/tree/main/2043-simple-bank-system/) | Medium |
 | [3242-design-neighbor-sum-service](https://github.com/rai-kriti/pepcp/tree/main/3242-design-neighbor-sum-service/) | Easy |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
