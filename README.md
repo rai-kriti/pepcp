@@ -141,6 +141,7 @@ Leetcode
 | [1255-maximum-score-words-formed-by-letters](https://github.com/rai-kriti/pepcp/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1331-rank-transform-of-an-array](https://github.com/rai-kriti/pepcp/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/rai-kriti/pepcp/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [1600-throne-inheritance](https://github.com/rai-kriti/pepcp/tree/main/1600-throne-inheritance/) | Medium |
 | [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
 | [1943-describe-the-painting](https://github.com/rai-kriti/pepcp/tree/main/1943-describe-the-painting/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/rai-kriti/pepcp/tree/main/1980-find-unique-binary-string/) | Medium |
@@ -240,6 +241,7 @@ Leetcode
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/rai-kriti/pepcp/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/rai-kriti/pepcp/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/rai-kriti/pepcp/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [1600-throne-inheritance](https://github.com/rai-kriti/pepcp/tree/main/1600-throne-inheritance/) | Medium |
 | [3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/rai-kriti/pepcp/tree/main/3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -258,6 +260,7 @@ Leetcode
 | [0589-n-ary-tree-preorder-traversal](https://github.com/rai-kriti/pepcp/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/rai-kriti/pepcp/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0787-cheapest-flights-within-k-stops](https://github.com/rai-kriti/pepcp/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [1600-throne-inheritance](https://github.com/rai-kriti/pepcp/tree/main/1600-throne-inheritance/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rai-kriti/pepcp/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/rai-kriti/pepcp/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/rai-kriti/pepcp/tree/main/3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii/) | Hard |
@@ -730,6 +733,7 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0355-design-twitter](https://github.com/rai-kriti/pepcp/tree/main/0355-design-twitter/) | Medium |
+| [1600-throne-inheritance](https://github.com/rai-kriti/pepcp/tree/main/1600-throne-inheritance/) | Medium |
 | [1603-design-parking-system](https://github.com/rai-kriti/pepcp/tree/main/1603-design-parking-system/) | Easy |
 | [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
 | [1845-seat-reservation-manager](https://github.com/rai-kriti/pepcp/tree/main/1845-seat-reservation-manager/) | Medium |
