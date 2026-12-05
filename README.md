@@ -147,6 +147,7 @@ Leetcode
 | [1980-find-unique-binary-string](https://github.com/rai-kriti/pepcp/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2043-simple-bank-system](https://github.com/rai-kriti/pepcp/tree/main/2043-simple-bank-system/) | Medium |
 | [2336-smallest-number-in-infinite-set](https://github.com/rai-kriti/pepcp/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/rai-kriti/pepcp/tree/main/2526-find-consecutive-integers-from-a-data-stream/) | Medium |
 | [2549-count-distinct-numbers-on-board](https://github.com/rai-kriti/pepcp/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [3242-design-neighbor-sum-service](https://github.com/rai-kriti/pepcp/tree/main/3242-design-neighbor-sum-service/) | Easy |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/rai-kriti/pepcp/tree/main/3381-maximum-subarray-sum-with-length-divisible-by-k/) | Medium |
@@ -509,6 +510,7 @@ Leetcode
 | [1255-maximum-score-words-formed-by-letters](https://github.com/rai-kriti/pepcp/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1603-design-parking-system](https://github.com/rai-kriti/pepcp/tree/main/1603-design-parking-system/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/rai-kriti/pepcp/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/rai-kriti/pepcp/tree/main/2526-find-consecutive-integers-from-a-data-stream/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -708,6 +710,7 @@ Leetcode
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/rai-kriti/pepcp/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/rai-kriti/pepcp/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/rai-kriti/pepcp/tree/main/2526-find-consecutive-integers-from-a-data-stream/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -739,6 +742,7 @@ Leetcode
 | [1845-seat-reservation-manager](https://github.com/rai-kriti/pepcp/tree/main/1845-seat-reservation-manager/) | Medium |
 | [2043-simple-bank-system](https://github.com/rai-kriti/pepcp/tree/main/2043-simple-bank-system/) | Medium |
 | [2336-smallest-number-in-infinite-set](https://github.com/rai-kriti/pepcp/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/rai-kriti/pepcp/tree/main/2526-find-consecutive-integers-from-a-data-stream/) | Medium |
 | [3242-design-neighbor-sum-service](https://github.com/rai-kriti/pepcp/tree/main/3242-design-neighbor-sum-service/) | Easy |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
@@ -922,4 +926,5 @@ Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1656-design-an-ordered-stream](https://github.com/rai-kriti/pepcp/tree/main/1656-design-an-ordered-stream/) | Easy |
+| [2526-find-consecutive-integers-from-a-data-stream](https://github.com/rai-kriti/pepcp/tree/main/2526-find-consecutive-integers-from-a-data-stream/) | Medium |
 <!---LeetCode Topics End-->
